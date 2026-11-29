@@ -35,12 +35,12 @@ NOTE:  if the optional timeout is used code will execute faster.
 === Parameters
 `pin`: the number of the Arduino pin on which you want to read the pulse. Allowed data types: `int`. +
 `value`: type of pulse to read: either link:../../../variables/constants/highlow/[HIGH] or link:../../../variables/constants/highlow/[LOW]. Allowed data types: `int`. +
-`timeout` (optional): the number of microseconds to wait for the pulse to start; default is one second. Allowed data types: `unsigned long`.
+`timeout` (optional): the number of microseconds to wait before giving up; default is one second. Allowed data types: `unsigned long`.
 
 
 [float]
 === Returns
-The length of the pulse (in microseconds) or 0 if no pulse started before the timeout. Data type: `unsigned long`.
+The length of the pulse (in microseconds) or 0 if no pulse is received before the timeout. Data type: `unsigned long`.
 
 --
 // OVERVIEW SECTION ENDS
