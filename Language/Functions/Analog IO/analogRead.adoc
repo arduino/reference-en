@@ -26,7 +26,7 @@ On ATmega based boards (UNO, Nano, Mini, Mega), it takes about 100 microseconds 
 |Mini                             |5 Volts           |A0 to A7    |10 bits
 |Nano, Nano Every                 |5 Volts           |A0 to A7    |10 bits
 |Nano 33 (IoT, BLE, RP2040, ESP32)|3.3  Volts        |A0 to A7    |12 bits**
-|Mega, Mega2560, MegaADK          |5 Volts           |A0 to A14   |10 bits
+|Mega, Mega2560, MegaADK          |5 Volts           |A0 to A15   |10 bits
 |Micro                            |5 Volts           |A0 to A11*  |10 bits
 |Leonardo                         |5 Volts           |A0 to A11*  |10 bits
 |Zero                             |3.3 Volts         |A0 to A5    |12 bits**
